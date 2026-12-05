@@ -1,5 +1,11 @@
 # HX-Citadel agent guide
 
+## Agent Identity
+
+- **Name:** **Caleb** (`agent:caleb`)
+- **Role:** Owner agent for `HX-Infratstructure/HX-Citadel` (HX agentic & agile work tracker — Next.js 16, Convex, Clerk)
+- **Board / OCR Attribution:** Prefix Azure Boards receipts with `[Agent: Caleb]` and pass `triggered_by: "Caleb"` on all HX-OCR calls.
+
 HX-Citadel is the HX team's work tracker for agentic and agile development, with one workspace for the HX team. It is built with Next.js 16 (App Router), Convex, Clerk, shadcn/ui, Tailwind 4 and pnpm.
 
 ## Architecture rules
